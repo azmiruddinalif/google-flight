@@ -1,0 +1,21 @@
+{
+  "files": [],
+  "compilerOptions": {
+    "types": ["node"],
+    "baseUrl": "./src",
+    "paths": {
+      "@pages/*": ["pages/*"],
+      "@globalComponents/*": ["globalComponents/*"],
+      "@images/*": ["assets/images/*"],
+      "@layout/*": ["layout/*"],
+      "@service/*": ["service/*"],
+      "@queries/*": ["queries/*"],
+      "@utils/*": ["utils/*"],
+      "@hooks/*": ["hooks/*"]
+    }
+  },
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
